@@ -55,3 +55,4 @@ Los inversionistas compraban esperando
 ganancias rápidas, dividendos generosos
 y monopolios comerciales.
 Tulipomanía (1636–1637)
+El episodio más famoso del período. 
